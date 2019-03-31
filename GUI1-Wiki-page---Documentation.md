@@ -64,6 +64,7 @@ tooltips are functioning.
 Selenium can be used to develop further GUI tests on the website. It helps to automatically and
 quickly fill in formulas, navigate through pages, check for elements to be there, check the attributes
 of elements and more. To find the desired elements, the XML Path Language (XPATH) is used.
+_We have removed the Selenium tests upon request. See[Pull Request 77 (master branch)](https://github.com/muesli-hd/muesli/pull/77)_
 
 **Work distribution inside the group:**
 
