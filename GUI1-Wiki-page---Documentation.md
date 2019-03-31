@@ -40,7 +40,7 @@ Hyperlinks has been misleading. The issue is solved by adding more appropriate n
 hinzufügen”.
 
 For the implementation, a simple text change on the HTML together with one new class context had been enough.
-_We have reverted the changes upon request [(Pull Request 77)](https://github.com/muesli-hd/muesli/pull/77)`. The new class context shall be removed._
+_We have reverted the changes upon request [(Pull Request 77)](https://github.com/muesli-hd/muesli/pull/77). The new class context shall be removed._
 
 **4. Export exam results or a list of participants as Excel file**
 
