@@ -40,7 +40,7 @@ Hyperlinks has been misleading. The issue is solved by adding more appropriate n
 hinzufügen”.
 
 For the implementation, a simple text change on the HTML together with one new class context had been enough.
-_We have reverted the changes upon request. The new class context shall be removed._
+_We have reverted the changes upon request [(Pull Request 77)](https://github.com/muesli-hd/muesli/pull/77)`. The new class context shall be removed._
 
 **4. Export exam results or a list of participants as Excel file**
 
@@ -52,7 +52,7 @@ includes among others the student number, the student’s name and the student�
 For the implementation, we have added an additional sheet to the class Export where we iterate
 through the data from the database and format it in the desired way. Then we changed the HTML
 code to have a hyperlink for this functionality.
-_We have reverted partially the changes upon request. The additional sheet with extra data shall be removed because it might not fit to the university grading system._
+_We have reverted partially the changes upon request [(Pull Request 77)](https://github.com/muesli-hd/muesli/pull/77). The additional sheet with extra data shall be removed because it might not fit to the university grading system._
 
 **5. Selenium Tests for the tooltips and Excel exports**
 
@@ -64,7 +64,7 @@ tooltips are functioning.
 Selenium can be used to develop further GUI tests on the website. It helps to automatically and
 quickly fill in formulas, navigate through pages, check for elements to be there, check the attributes
 of elements and more. To find the desired elements, the XML Path Language (XPATH) is used.
-_We have removed the Selenium tests upon request. See[Pull Request 77 (master branch)](https://github.com/muesli-hd/muesli/pull/77)_
+_We have removed the Selenium tests upon request. See [Pull Request 77](https://github.com/muesli-hd/muesli/pull/77)_
 
 **Work distribution inside the group:**
 
